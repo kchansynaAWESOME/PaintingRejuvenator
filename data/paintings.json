@@ -1,0 +1,46 @@
+{
+  "paintings": [
+    {
+      "id": "sunflowers-1888-national-gallery",
+      "title": "Sunflowers",
+      "artist": "Vincent van Gogh",
+      "year": "1888",
+      "collection": "National Gallery, London",
+      "image": "images/paintings/sunflowers-1888-national-gallery.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Sunflowers_(1888,_National_Gallery_London).jpg",
+      "mask": null,
+      "notes": "Painted in Arles in August 1888 for the Yellow House. Yellow on yellow: chrome yellows run through both the flowers and the background.",
+      "presets": {
+        "chrome-yellow": {}
+      }
+    },
+    {
+      "id": "sunflowers-1889-van-gogh-museum",
+      "title": "Sunflowers (repetition)",
+      "artist": "Vincent van Gogh",
+      "year": "1889",
+      "collection": "Van Gogh Museum, Amsterdam",
+      "image": "images/paintings/sunflowers-1889-van-gogh-museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Zonnebloemen_-_s0031V1962_-_Van_Gogh_Museum.jpg",
+      "mask": null,
+      "notes": "A repetition Van Gogh painted in January 1889. Technical studies of this canvas found areas painted with the more light-sensitive kind of chrome yellow.",
+      "presets": {
+        "chrome-yellow": { "lightnessLift": 0.35, "chromaGain": 0.3, "huePull": 0.6 }
+      }
+    },
+    {
+      "id": "bedroom-1888-van-gogh-museum",
+      "title": "The Bedroom",
+      "artist": "Vincent van Gogh",
+      "year": "1888",
+      "collection": "Van Gogh Museum, Amsterdam",
+      "image": "images/paintings/bedroom-1888-van-gogh-museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:De_slaapkamer_-_s0047V1962_-_Van_Gogh_Museum.jpg",
+      "mask": null,
+      "notes": "Van Gogh described the walls as pale violet; they read as blue today because a red lake pigment faded. This model only restores the yellows (bed, chairs). The walls would need a separate red-lake model.",
+      "presets": {
+        "chrome-yellow": {}
+      }
+    }
+  ]
+}

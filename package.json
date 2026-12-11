@@ -1,0 +1,14 @@
+{
+  "name": "painting-rejuvenator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Estimate how Van Gogh's darkened chrome yellows looked when freshly painted.",
+  "type": "module",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
